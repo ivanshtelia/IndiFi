@@ -1,11 +1,11 @@
-package org.fordem.indifi.ui.db
+package org.fordem.indifi.ui.model
 
 import androidx.room.Entity
 import androidx.room.PrimaryKey
 
-@Entity(tableName = "device_info")
-data class DeviceInfo(
-    @PrimaryKey(autoGenerate = true) val deviceId: Int = 0,  // e.g., GM_1, GO_xT, etc.
+@Entity(tableName = "own_device_info")
+data class OwnDeviceInfo(
+    @PrimaryKey val id: Int = 1, // Always only one row
     val name: String,
     val ip: String,
     val isGroupOwner: Boolean,
