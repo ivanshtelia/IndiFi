@@ -39,6 +39,14 @@ o Both GO and GM should open the chat screen for each other from the main screen
 o Confirm details (device name, IP, and role).
 o Begin exchanging encrypted messages.
 
+Limitations:
+o Wi-Fi direct only allows limited device to attach in one group (e.g. 5 GM + 1 GO, number of devices may vary depending on o make and model).
+o To take over this limited devices connectivity with WFD, Legacy Wi-Fi roles comes in, by which one device on the group (probably the Group Owner of the group), acts as a relay, would try to connect to the member of the other group (the Group owner of the other group).
+o One GO should enable its hotspot and make it an open connection (without password protection)so that the other GO can find it and connect to it easily. 
+o The second GO should enable its Wifi enabled so that, it can find the other hotspot and connect to it.
+o After the connection both GO can now share the members list to eachother.
+o Attached devices can now send and receive encrypted messages across other connected groups via Hotspot bridging.
+
 Troubleshooting
 For Wi-Fi Direct:
 * If connection fails or the invitation is declined:
